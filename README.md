@@ -20,20 +20,6 @@ Notebooks:
 
 Open each notebook in order and run the cells sequentially. The notebooks are self-contained and include setup, explanations, and exercises.
 
-## LinkedIn post automation
-
-This repo includes a helper script and a scheduled GitHub Action to generate LinkedIn post drafts from each notebook:
-
-- `generate_linkedin_post_drafts.py`: extracts notebook titles and generates `linkedin_post_drafts.md`
-- `.github/workflows/generate_linkedin_post_drafts.yml`: runs weekly and commits refreshed drafts back to the repo
-
-To use it locally:
-
-1. Open a terminal in the repo root.
-2. Run `python generate_linkedin_post_drafts.py`.
-3. Update the generated `linkedin_post_drafts.md` with your GitHub repo link and LinkedIn messaging.
-4. Schedule the posts through your preferred LinkedIn scheduler using the draft text.
-
 ## First contribution
 This repository is designed around `01_RL_Fundamentals.ipynb` as the foundational notebook. It includes:
 
